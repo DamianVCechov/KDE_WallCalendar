@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  
+  <group name="General">
+    <entry name="urlJanuary" type="String"> <label>URL obrázku (Leden)</label> <default></default> </entry>
+    <entry name="urlFebruary" type="String"> <label>URL obrázku (Únor)</label> <default></default> </entry>
+    <entry name="urlMarch" type="String"> <label>URL obrázku (Březen)</label> <default></default> </entry>
+    <entry name="urlApril" type="String"> <label>URL obrázku (Duben)</label> <default></default> </entry>
+    <entry name="urlMay" type="String"> <label>URL obrázku (Květen)</label> <default></default> </entry>
+    <entry name="urlJune" type="String"> <label>URL obrázku (Červen)</label> <default></default> </entry>
+    <entry name="urlJuly" type="String"> <label>URL obrázku (Červenec)</label> <default></default> </entry>
+    <entry name="urlAugust" type="String"> <label>URL obrázku (Srpen)</label> <default></default> </entry>
+    <entry name="urlSeptember" type="String"> <label>URL obrázku (Září)</label> <default></default> </entry>
+    <entry name="urlOctober" type="String"> <label>URL obrázku (Říjen)</label> <default></default> </entry>
+    <entry name="urlNovember" type="String"> <label>URL obrázku (Listopad)</label> <default></default> </entry>
+    <entry name="urlDecember" type="String"> <label>URL obrázku (Prosinec)</label> <default></default> </entry>
+    
+    <entry name="calendarHeight" type="Int">
+      <label>Výška kalendáře (px)</label>
+      <default>100</default>
+    </entry>
+    <entry name="enabledCalendarPlugins" type="StringList">
+      <default>holidays</default>
+    </entry>
+  </group>
+</kcfg>

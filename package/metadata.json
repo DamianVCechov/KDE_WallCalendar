@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "KPlugin": {
+        "Id": "com.damianvcechov.wallcalendar",
+        "Name": "Wall Calendar",
+        "Version": "1.0.0",
+        "Category": "Date and Time",
+        "Icon": "office-calendar",
+        "License": "GPLv3",
+        "Website": "https://github.com/DamianVCechov/KDE_WallCalendar",
+        "Authors": [
+            { "Name": "DamianVCechov", "Email": "damianvcechov@gmail.com" }
+        ],
+        "Description": "Kalendář s obrázkem",
+        "EnabledByDefault": true
+    }
+}
