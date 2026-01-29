@@ -2,6 +2,7 @@
 
 # Usage
 The widget does not contain any images or links to them. In the settings, paste the URL on the image for each month. It can be on disk or on an accessible network.
+Public holidays are for Czech Republic.
 
 # Instalation
 
